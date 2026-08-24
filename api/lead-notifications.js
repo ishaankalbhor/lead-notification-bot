@@ -108,10 +108,10 @@ export default async function handler(req, res) {
         const lastName = props.lastname || 'N/A';
         const email = props.email || 'N/A';
 
-        const subject = `🔥 New Lead: ${firstName} ${lastName}`;
+        const subject = `New Lead: ${firstName && lastName ? firstName + ' ' + lastName : email}`;
         const htmlBody = `
           <h2>New Lead Assigned</h2>
-          <p><strong>Name:</strong> ${firstName} ${lastName}</p>
+          <p><strong>Name:</strong> ${firstName && lastName ? firstName + ' ' + lastName : email}</p>
           <p><strong>Email:</strong> ${email}</p>
           <p><strong>Created:</strong> ${new Date(props.createdate).toLocaleString()}</p>
           <p style="color: red; font-weight: bold;">⏰ Follow up within 24 hours or you'll get a reminder!</p>
