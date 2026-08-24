@@ -1,0 +1,16 @@
+{
+  "name": "lead-notification-bot",
+  "version": "1.0.0",
+  "description": "HubSpot lead notification and follow-up reminder bot",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "node-fetch": "^2.7.0",
+    "nodemailer": "^6.9.7",
+    "pg": "^8.11.3"
+  }
+}

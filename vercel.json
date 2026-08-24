@@ -1,0 +1,12 @@
+{
+  "crons": [
+    {
+      "path": "/api/lead-notifications",
+      "schedule": "0 9 * * *"
+    },
+    {
+      "path": "/api/lead-reminders",
+      "schedule": "0 9 * * *"
+    }
+  ]
+}
