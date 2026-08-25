@@ -123,7 +123,8 @@ export default async function handler(req, res) {
         // Log to database
         await pool.query(
           `INSERT INTO lead_notifications (contact_id, contact_email, contact_name, initial_notification_sent_at)
-           VALUES ($1, $2, $3, NOW())`,
+           VALUES ($1, $2, $3, NOW())
+           ON CONFLICT (contact_id) DO NOTHING`,
           [contactId, email, `${firstName} ${lastName}`]
         );
 
