@@ -129,7 +129,7 @@ export default async function handler(req, res) {
 
       // Reminder 3: 72 hours (then escalate to Andre)
       else if (hoursSinceCreated >= 72 && !reminder_3_sent_at) {
-        const andresEmail = 'andre@tech-innovations.io';
+        const andresEmail = 'amiranda@tech-innovations.io';
         const subject = `🚨 ESCALATION: ${contact_name} still not contacted after 72 hours`;
         const htmlBody = `
           <h2>Lead Escalation</h2>
